@@ -1,4 +1,4 @@
-# Tesswik | تيسويك
+# Tesswik | تيسويق
 
 **[tesswik.vercel.app](https://tesswik.vercel.app/)**
 
