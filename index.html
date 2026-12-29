@@ -7,9 +7,7 @@
 <title>Tesswik | أنشئ متجرك الإلكتروني في الجزائر</title>
 <meta name="description" content="Tesswik (تيسويق) منصة جزائرية قيد التطوير لإنشاء متجر إلكتروني بالعربية، مع الدفع عند الاستلام وأسعار توصيل لكل ولاية، دون الحاجة إلى البرمجة.">
 <link rel="canonical" href="https://tesswik.vercel.app/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<meta name="theme-color" content="#0b7a52">
+<meta name="theme-color" content="#04201a">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_DZ">
 <meta property="og:site_name" content="Tesswik">
@@ -23,126 +21,373 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"Tesswik","alternateName":["تيسويق","Tasswik","Tessik"],"url":"https://tesswik.vercel.app/","description":"Tesswik (تيسويق) منصة جزائرية قيد التطوير لإنشاء متجر إلكتروني بالعربية، مع الدفع عند الاستلام وأسعار توصيل لكل ولاية، دون الحاجة إلى البرمجة.","inLanguage":"ar-DZ"}
 </script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Alexandria;src:url(/alexandria-arabic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFC,U+200C-200E}
-@font-face{font-family:Alexandria;src:url(/alexandria-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+2000-200B,U+2010-206F}
+@font-face{font-family:Alexandria;src:url(alexandria-arabic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFC,U+200C-200E}
+@font-face{font-family:Alexandria;src:url(alexandria-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+2000-200B,U+2010-206F}
+:root{--ink:#07231b;--deep:#04201a;--em:#0b7a58;--jade:#35d8a4;--mist:#eef6f2;--glow:#ffb98a;--soft:#4d665d;--shop:#0b7a58;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{background:#edf6ef;color:#0d1f16;font:400 1.0625rem/1.9 Alexandria,"Geeza Pro",Tahoma,sans-serif}
-a{color:inherit}
-:focus-visible{outline:3px solid #ffb84d;outline-offset:3px}
-.wrap{width:min(100% - 2.5rem,72rem);margin-inline:auto}
-.hero{background:#0b7a52 url(/wave.svg) center bottom calc(11rem - 29vw)/max(100%,60rem) auto no-repeat;color:#fff;overflow:hidden}
-.top{display:flex;justify-content:space-between;align-items:center;padding-block:1.5rem}
-.logo{font-weight:700;font-size:1.5rem;text-decoration:none}
-nav{display:flex;gap:1.75rem}
-nav a{text-decoration:none;padding-block:.4rem}
-nav a:hover{text-decoration:underline;text-underline-offset:.4em}
-.split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:3rem;align-items:center;padding-block:2.5rem 0}
-.pitch{align-self:start;padding-block:2rem 14rem}
-h1{font-size:clamp(2.2rem,4.7vw,3.9rem);line-height:1.4;font-weight:700;text-wrap:balance}
-.lead{font-size:1.2rem;max-width:34em;margin-block:1.25rem 2rem}
-.btn{display:inline-block;background:#fff;color:#0d1f16;font-weight:600;text-decoration:none;padding:.8rem 1.75rem;border-radius:.6rem}
-.btn:hover{background:#93e9c0}
-.status{margin-top:1.25rem;font-size:.95rem}
-.shop{background:#fff;color:#0d1f16;border-radius:1.75rem 1.75rem 0 0;padding:1.1rem 1.1rem 1.75rem;max-width:23rem;width:100%;justify-self:center;align-self:end;box-shadow:0 0 0 .5rem #0d1f16;font-size:.9rem;line-height:1.6}
-.shop b{display:block;font-size:1.05rem}
-.shop svg{display:block;width:100%;border-radius:.8rem;margin-block:.8rem}
-.row{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
-.field{border:1px solid #b9cfc1;border-radius:.5rem;padding:.5rem .8rem;margin-top:.55rem;color:#4b6356}
-.order{background:#0b7a52;color:#fff;text-align:center;font-weight:600;border-radius:.5rem;padding:.7rem;margin-top:.8rem}
-section{padding-block:clamp(4rem,9vw,7rem)}
-h2{font-size:clamp(1.7rem,3.2vw,2.6rem);line-height:1.5;font-weight:700;text-wrap:balance}
-h3{font-size:1.2rem;font-weight:600;line-height:1.6}
-.steps{list-style:none;padding:0;margin-top:3rem;display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;counter-reset:s}
-.steps li{counter-increment:s}
-.steps li::before{content:counter(s);display:block;font-size:3.5rem;line-height:1.3;font-weight:700;color:#0b7a52}
-.local{background:#0d1f16;color:#edf6ef}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem 5rem;align-items:center}
-.points{display:grid;gap:1.75rem;margin-top:2rem}
-.points h3{color:#93e9c0}
-table{width:100%;border-collapse:collapse;background:#fff;color:#0d1f16;border-radius:1rem;overflow:hidden}
-caption{caption-side:bottom;padding-top:.9rem;font-size:.9rem;color:#b9cfc1;text-align:start}
-th,td{text-align:start;padding:.95rem 1.25rem;font-weight:400}
-thead th{background:#93e9c0;font-weight:600}
-tbody tr+tr{border-top:1px solid #dbe8df}
-.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:2rem 4rem}
-details{border-bottom:1px solid #b9cfc1;padding-block:1.1rem}
-summary{cursor:pointer;font-weight:600;font-size:1.1rem}
-details p{padding-top:.7rem;max-width:42em}
-footer{background:#0b7a52;color:#fff;padding-block:2rem}
-@media(max-width:800px){
-nav{gap:1.1rem;font-size:.95rem}
-.split,.two,.faq,.steps{grid-template-columns:minmax(0,1fr)}
-.split{padding-top:0}
-.pitch{padding-block:1.5rem 1rem}
-.hero{background-position:35% bottom}
+body{background:#fff;color:var(--ink);font:400 1.0625rem/1.8 Alexandria,"Geeza Pro",Tahoma,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--jade);outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,76rem);margin-inline:auto}
+h1,h2{font-weight:500;line-height:1.3;text-wrap:balance}
+h1{font-size:clamp(2.6rem,5.2vw,5rem)}
+h2{font-size:clamp(2rem,4.2vw,3.75rem)}
+h3{font-size:1.35rem;font-weight:500;line-height:1.5}
+.mid{text-align:center}.mid p{color:var(--soft);max-width:34em;margin:1rem auto 0;font-size:1.1rem}
+.js .rv .w{display:inline-block;opacity:0;filter:blur(14px);transform:translateY(.35em);transition:opacity .9s var(--ease),filter .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i)*75ms)}
+.js .rv.on .w{opacity:1;filter:none;transform:none}
+.js .up{opacity:0;transform:translateY(1.5rem);transition:opacity 1s .45s,transform 1s .45s var(--ease)}
+.js .up.on{opacity:1;transform:none}
+
+/* hero */
+.panel{position:relative;margin:.6rem;border-radius:1.9rem;overflow:hidden;color:#fff;isolation:isolate;background:radial-gradient(60% 80% at 25% 60%,#0b7a58,#04201a 75%)}
+.panel canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.top{display:flex;justify-content:space-between;align-items:center;padding-block:1.4rem}
+.logo{font-size:1.4rem;font-weight:600;text-decoration:none}
+nav{display:flex;gap:2rem;align-items:center;font-size:.98rem}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
+.btn{display:inline-block;border:0;cursor:pointer;background:#fff;color:var(--ink);font-weight:500;text-decoration:none;padding:.85rem 1.75rem;border-radius:99px;transition:box-shadow .5s,transform .5s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 0 6px #ffffff2e,0 12px 50px #35d8a499}
+.split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:2rem;min-height:min(47rem,calc(100svh - 6.5rem))}
+.pitch{align-self:center;padding-block:2rem 5rem}
+.pitch p{font-size:1.18rem;max-width:29em;margin-block:1.4rem 2.2rem;color:#dff3ea}
+.pitch small{display:block;margin-top:1.4rem;font-size:.92rem;color:#b9d8cb}
+.stage{position:relative;display:grid;justify-items:center;align-items:end;perspective:1400px}
+.phone{position:relative;width:20.5rem;height:41rem;margin-bottom:-3.5rem;border-radius:3rem;background:#06110d;padding:.6rem;box-shadow:0 0 0 1px #ffffff3d,0 40px 90px #0009,0 0 120px #35d8a440;transform:rotateY(var(--ry,9deg)) rotateX(var(--rx,3deg));transition:transform .5s ease-out}
+.screen{position:relative;height:100%;border-radius:2.45rem;overflow:hidden;background:#fff;color:var(--ink);line-height:1.6}
+.bar{display:flex;justify-content:center;padding:1.15rem 1rem .8rem;font-weight:600;color:var(--shop)}
+.screen>img{display:block;width:calc(100% - 1.5rem);height:19.5rem;object-fit:cover;border-radius:1.4rem;margin-inline:auto;transition:transform 1s var(--ease)}
+.item{display:flex;justify-content:space-between;padding:1rem 1.2rem 0;font-weight:500;font-size:1.05rem}
+.about{padding:.2rem 1.2rem;font-size:.85rem;color:var(--soft)}
+.cta{margin:.9rem 1.1rem 0;background:var(--shop);color:#fff;border-radius:1rem;text-align:center;padding:.75rem;font-weight:500;transition:transform .25s}
+.sheet{position:absolute;inset:auto 0 0;background:#fff;border-radius:1.8rem 1.8rem 0 0;box-shadow:0 -20px 60px #04201a40;padding:1.3rem 1.1rem 5rem;transition:transform .9s var(--ease);font-size:.92rem}
+.sheet b{font-weight:600;font-size:1.05rem}
+.f{border-radius:.8rem;background:var(--mist);padding:.5rem .9rem;margin-top:.5rem;min-height:3.35rem;line-height:1.35;font-weight:500}
+.f i{display:block;font-style:normal;font-weight:400;font-size:.72rem;color:var(--soft)}
+.sum{display:flex;justify-content:space-between;padding:.8rem .3rem 0;font-weight:600}
+.sheet .cta{margin-inline:0}
+.done{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:.6rem;text-align:center;color:#fff;background:radial-gradient(circle at 50% 40%,#35d8a4,var(--em) 45%,#04201a);opacity:0;transition:opacity .7s;font-size:1.25rem;font-weight:500}
+.done::before{content:"";width:2.6rem;height:1.35rem;border:solid #fff;border-width:0 0 5px 5px;transform:rotate(-45deg) scale(.3);transition:transform .8s .2s var(--ease);margin-bottom:1rem}
+.done span{font-size:.9rem;font-weight:400}
+.js .s0 .sheet{transform:translateY(105%)}
+.s0 .screen>img,.s3 .screen>img{transform:none}.s1 .screen>img{transform:scale(1.08)}
+.press .cta{transform:scale(.94)}
+.s3 .done{opacity:1}.s3 .done::before{transform:rotate(-45deg)}
+.glass{position:absolute;background:#ffffffeb;color:var(--ink);border-radius:1.2rem;padding:.8rem 1rem;font-size:.88rem;line-height:1.55;box-shadow:0 24px 60px #02110c66;display:flex;gap:.8rem;align-items:center;transition:opacity .7s,transform .9s var(--ease),filter .7s}
+.glass img{width:2.9rem;height:2.9rem;border-radius:.8rem;object-fit:cover}
+.glass b{display:block;font-weight:600}
+.note{top:16%;left:-1.5rem}.fee{bottom:20%;right:-2rem}
+.js .stage:not(.n) .note,.js .stage:not(.d) .fee{opacity:0;transform:translateY(1.2rem) scale(.92);filter:blur(8px)}
+
+/* messages become one order */
+.mess{height:260vh}
+.pin{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-rows:auto 1fr;padding-top:clamp(4.5rem,11vh,8rem)}
+.pin .mid{position:relative;z-index:1}
+.field{position:relative;--p:1}
+.halo{position:absolute;left:50%;top:46%;width:46rem;height:46rem;margin:-23rem;border-radius:50%;background:radial-gradient(circle,#ffb98a 0,#a9f0d3 24%,#35d8a466 42%,transparent 68%);filter:blur(30px);opacity:calc(var(--p)*.95);transform:scale(calc(.3 + var(--p)*.75))}
+.say{position:absolute;left:50%;top:46%;white-space:nowrap;background:var(--mist);border-radius:1.3rem 1.3rem .35rem 1.3rem;padding:.7rem 1.2rem;font-size:1.05rem;will-change:transform}
+.say:nth-child(odd){background:var(--ink);color:#fff;border-radius:1.3rem 1.3rem 1.3rem .35rem}
+.one{position:absolute;left:50%;top:46%;width:min(25rem,88vw);background:#fff;border-radius:1.7rem;padding:1.2rem;box-shadow:0 40px 100px #07231b38,0 0 0 1px #07231b0d}
+.one .h{display:flex;gap:1rem;align-items:center}
+.one img{width:4.5rem;height:4.5rem;border-radius:1rem;object-fit:cover}
+.one b{font-weight:600;display:block;font-size:1.15rem}
+.one dl{display:grid;gap:.35rem;margin-top:1rem}
+.one dl div{display:flex;justify-content:space-between}
+.one dt{color:var(--soft)}.one dd{margin:0;font-weight:500}
+.one .tot{font-size:1.35rem;border-top:1px solid #dcebe4;padding-top:.7rem;margin-top:.4rem}
+
+/* steps */
+.sec{padding-block:clamp(5rem,10vw,9rem)}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(2rem,5vw,5rem);margin-top:4rem;align-items:center}
+.flow ol{list-style:none;padding:0}
+.flow li{position:relative;border-top:1px solid #d5e5dd}
+.flow li button{display:block;width:100%;text-align:start;background:none;border:0;cursor:pointer;padding:1.6rem 0}
+.flow strong{display:block;font-weight:500;font-size:clamp(1.4rem,2.2vw,1.9rem);line-height:1.5;color:#6b8279;transition:color .5s}
+.flow li span{display:block;color:var(--soft);max-width:27em}
+.flow li[aria-current] strong{color:var(--ink)}
+.flow li::before{content:"";position:absolute;top:-2px;inset-inline:0;height:3px;border-radius:3px;background:linear-gradient(to left,var(--em),var(--jade),var(--glow));transform:scaleX(0);transform-origin:right}
+.flow li[aria-current]::before{transform:scaleX(1)}
+.auto li[aria-current]::before{animation:fill 6s linear}
+@keyframes fill{from{transform:scaleX(0)}}
+.view{position:relative;height:35rem;border-radius:1.9rem;overflow:hidden;isolation:isolate;background:#0a6a4d}
+.view::before,.view::after{content:"";position:absolute;z-index:-1;width:75%;aspect-ratio:1;border-radius:50%;filter:blur(55px);animation:drift 14s ease-in-out infinite alternate}
+.view::before{background:var(--jade);top:-25%;right:-15%}
+.view::after{background:radial-gradient(#ffc9a3 20%,#ffb98a00 70%);bottom:-35%;left:-10%;animation-duration:19s;animation-direction:alternate-reverse}
+@keyframes drift{to{transform:translate(-38%,32%) scale(1.25)}}
+.sc{position:absolute;inset:0;display:grid;place-content:center;gap:1rem;padding:1.5rem;transition:opacity .7s,transform .9s var(--ease),filter .7s,visibility .7s}
+.sc:not(.on){opacity:0;visibility:hidden;transform:scale(.94);filter:blur(12px)}
+.card{background:#fff;border-radius:1.5rem;padding:1.4rem;width:min(25rem,80vw);box-shadow:0 30px 80px #04201a4d}
+.card label{display:block;font-size:.95rem;color:var(--soft);margin-bottom:.4rem}
+.card input[type=text]{width:100%;border:0;background:var(--mist);border-radius:1rem;padding:.8rem 1.1rem;font-size:1.3rem;font-weight:500}
+.tones{border:0;padding:0;display:flex;gap:.7rem;margin-top:1.1rem;align-items:center}
+.tones legend{float:right;margin-inline-end:.8rem;color:var(--soft);font-size:.95rem}
+.tones input{appearance:none;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--c);cursor:pointer;transition:box-shadow .3s;margin:0}
+.tones input:checked{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--c)}
+.front{padding:0;overflow:hidden}
+.front div{background:var(--shop);color:#fff;font-size:1.7rem;font-weight:500;padding:2.3rem 1.4rem 1.2rem;transition:background .6s;overflow-wrap:anywhere;line-height:1.4}
+.front p{padding:.8rem 1.4rem;font-size:.95rem;color:var(--soft)}
+.goods{grid-template-columns:repeat(2,min(13rem,38vw))}
+.good{background:#fff;border-radius:1.4rem;padding:.6rem;box-shadow:0 30px 80px #04201a40;font-size:.95rem;font-weight:500}
+.good:first-child{grid-row:span 2;align-self:center}
+.good img{display:block;width:100%;height:9.5rem;object-fit:cover;border-radius:1rem}
+.good:first-child img{height:17rem}
+.good div{display:flex;justify-content:space-between;flex-wrap:wrap;column-gap:.5rem;padding:.5rem .5rem .1rem}
+.sc.on .good,.sc.on .ord{animation:pop .9s var(--ease) backwards}
+.sc.on>:nth-child(2){animation-delay:.18s!important}.sc.on>:nth-child(3){animation-delay:.36s!important}.sc.on>:nth-child(4){animation-delay:.54s!important}
+@keyframes pop{from{opacity:0;transform:translateY(2.5rem) scale(.9)}}
+.ord{position:static;width:min(25rem,80vw)}
+.ord em{margin-inline-start:auto;font-style:normal;font-weight:600;white-space:nowrap}
+.link{justify-content:center;font-weight:500;font-size:1.05rem;color:#fff;background:#04201a;}
+
+/* delivery */
+.pay{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1rem;margin-top:4rem}
+.box{border-radius:1.9rem;padding:clamp(1.5rem,3vw,2.5rem);background:var(--mist);position:relative;overflow:hidden}
+.box p{color:var(--soft);margin-top:.3rem;max-width:30em}
+.calc{grid-row:span 2;color:#fff;background:var(--deep);isolation:isolate;display:flex;flex-direction:column}
+.calc::before{content:"";position:absolute;z-index:-1;width:42rem;height:42rem;left:-14rem;bottom:-27rem;border-radius:50%;background:radial-gradient(circle,#ffb98a,#35d8a4 32%,#0b7a58 52%,transparent 70%);filter:blur(24px);transition:transform 1.4s var(--ease);transform:translateX(calc(var(--k,0)*4.5rem)) scale(calc(1 + var(--k,0)*.1))}
+.calc p{color:#c2ddd1}
+.pick{border:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.pick legend{padding:0;margin-bottom:.6rem;color:#c2ddd1;font-size:.95rem}
+.pick label{cursor:pointer;border-radius:99px;padding:.6rem 1.3rem;background:#ffffff1c;transition:background .4s,color .4s}
+.pick label:hover{background:#ffffff33}
+.pick label:has(:checked){background:#fff;color:var(--ink);font-weight:500}
+.pick label:has(:focus-visible){outline:3px solid var(--jade);outline-offset:2px}
+.pick input{position:absolute;opacity:0;pointer-events:none}
+.total{margin-top:auto;padding-top:3rem}
+.total strong{display:block;font-weight:500;font-size:clamp(3.4rem,8vw,6.75rem);line-height:1.2;font-variant-numeric:tabular-nums;white-space:nowrap}
+.total p{color:#fff}
+.life{list-style:none;padding:0;margin-top:1.4rem;display:grid;gap:.55rem}
+.life li{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:1rem;padding:.7rem 1rem;font-weight:500}
+.life i{font-style:normal;font-size:.88rem;border-radius:99px;padding:.15rem .8rem;background:var(--mist);transition:background .6s,color .6s}
+.life i[data-s="1"]{background:#ffe3d0;color:#7a3a12}.life i[data-s="2"]{background:#c9f5e4;color:#07543c}.life i[data-s="3"]{background:var(--em);color:#fff}
+.words{white-space:nowrap;font-size:1.5rem;font-weight:500;margin:1.3rem -3rem 0;-webkit-mask:linear-gradient(90deg,transparent,#000 20% 80%,transparent);mask:linear-gradient(90deg,transparent,#000 20% 80%,transparent)}
+.words div{display:inline-block;animation:slide 26s linear infinite}
+.words span{display:inline-block;padding-inline:1rem;color:var(--em)}
+@keyframes slide{to{transform:translateX(50%)}}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:2rem 4rem;padding-bottom:clamp(5rem,10vw,9rem)}
+details{border-top:1px solid #d5e5dd}
+summary{cursor:pointer;list-style:none;font-weight:500;font-size:1.25rem;padding-block:1.35rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:.65rem;height:.65rem;border:solid var(--em);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .4s var(--ease);margin-inline:.5rem}
+details[open] summary::after{transform:rotate(225deg)}
+details p{padding-bottom:1.5rem;max-width:40em;color:var(--soft)}
+
+.end{text-align:center;padding-top:clamp(5rem,10vw,8rem)}
+.end .btn{margin-top:2rem}
+.end .big{display:block;font-weight:600;font-size:23.5vw;line-height:1;margin-block:clamp(3rem,8vw,7rem) -.17em;letter-spacing:-.045em;background:linear-gradient(#fff,#ffffff1f 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.foot{display:flex;justify-content:space-between;padding:1.2rem 1.6rem 1.8rem;font-size:.95rem;color:var(--soft)}
+
+@media(max-width:900px){
+.split,.flow,.pay,.faq{grid-template-columns:minmax(0,1fr)}
+.split{min-height:0;gap:0}.pitch{padding-block:2.5rem 3rem}
+.stage{height:33rem;align-items:start;overflow:hidden;margin-inline:-1.25rem;padding-top:1rem}
+.phone{width:18.5rem;margin:0}
+.note{left:.75rem;top:20%}.fee{right:.75rem;bottom:12%}
+.say{font-size:.92rem;padding:.55rem .9rem}
+.halo{width:30rem;height:30rem;margin:-15rem}
+.view{height:33rem;order:-1}.flow{margin-top:2.5rem}
+.calc{min-height:34rem}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:480px){nav{gap:1.1rem;font-size:.9rem;white-space:nowrap}nav a:nth-child(2){display:none}.foot{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}
+.mess{height:auto}.pin{position:static;height:auto;min-height:44rem}.say{display:none}
+}
 </style>
 </head>
 <body>
-<header class="hero">
+<header class="panel" id="hero"><canvas data-focus="-.42" aria-hidden="true"></canvas>
 <div class="wrap">
-<div class="top"><a class="logo" href="/" dir="ltr">Tesswik</a>
-<nav aria-label="أقسام الصفحة"><a href="#steps">كيف يعمل</a><a href="#faq">أسئلة شائعة</a></nav></div>
+<div class="top"><a class="logo" href="./" dir="ltr">Tesswik</a>
+<nav aria-label="أقسام الصفحة"><a href="#steps">كيف يعمل</a><a href="#pay">التوصيل والدفع</a><a href="#faq">أسئلة شائعة</a></nav></div>
 <div class="split">
 <div class="pitch">
-<h1>أنشئ متجرك الإلكتروني في&nbsp;الجزائر مع <span dir="ltr">Tesswik</span></h1>
-<p class="lead">اعرض منتجاتك، واستقبل الطلبات بالدفع عند الاستلام، وحدّد سعر التوصيل لكل ولاية. كل ذلك بالعربية ودون برمجة.</p>
-<a class="btn" href="#steps">شاهد كيف يعمل</a>
-<p class="status">المنصة قيد التطوير، وهذه صفحتها الرسمية.</p>
+<h1 class="rv">أنشئ متجرك الإلكتروني في الجزائر، وابدأ البيع من هاتفك</h1>
+<div class="up"><p>رابط واحد يعرض منتجاتك ويستقبل الطلبات بالدفع عند الاستلام، مع سعر توصيل واضح لكل ولاية. بالعربية ودون برمجة.</p>
+<a class="btn" href="#steps">جرّب اسم متجرك</a>
+<small>منصة Tesswik قيد التطوير، وهذه صفحتها الرسمية.</small></div>
 </div>
-<div class="shop" role="img" aria-label="مثال لصفحة منتج في متجر جزائري: حقيبة جلدية بسعر 4800 دينار مع نموذج طلب بالدفع عند الاستلام">
-<div class="row"><b>متجر الياسمين</b><span>مثال</span></div>
-<svg viewBox="0 0 200 130" aria-hidden="true"><path fill="#ffd9a0" d="M0 0h200v130H0z"/><path fill="none" stroke="#6d2f18" stroke-width="7" d="M70 58c0-46 60-46 60 0"/><path fill="#a34a24" d="M48 52h104l10 62H38z"/><path fill="#6d2f18" d="M48 52h104l4 26c-30 16-82 16-112 0z"/><circle cx="100" cy="88" r="6" fill="#ffd9a0"/></svg>
-<div class="row"><b>حقيبة جلدية</b><b>4800 دج</b></div>
-<div class="field">الاسم الكامل</div>
-<div class="field">رقم الهاتف</div>
-<div class="field">الولاية</div>
-<div class="order">اطلب الآن وادفع عند الاستلام</div>
+<div class="stage n d" id="stage" role="img" aria-label="عرض متحرك: زبونة تطلب حقيبة جلدية من هاتفها إلى وهران بمبلغ 5500 دج، فيصل الطلب مباشرة إلى صاحب المتجر">
+<div class="phone s1" id="phone" aria-hidden="true"><div class="screen">
+<div class="bar" data-shop>متجر الياسمين</div>
+<img src="bag.webp" width="720" height="800" alt="">
+<div class="item"><span>حقيبة جلدية</span><span>4800 دج</span></div>
+<div class="about">جلد طبيعي، خياطة يدوية</div>
+<div class="cta">اطلب الآن</div>
+<div class="sheet"><b>أكمل طلبك</b>
+<div class="f"><i>الاسم</i><span data-type="أمينة">أمينة</span></div>
+<div class="f"><i>الهاتف</i><span data-type="0550 00 00 00" dir="ltr">0550 00 00 00</span></div>
+<div class="f"><i>الولاية</i><span data-type="وهران">وهران</span></div>
+<div class="sum"><span>المجموع مع التوصيل</span><span>5500 دج</span></div>
+<div class="cta">أطلب وأدفع عند الاستلام</div></div>
+<div class="done">تم تسجيل طلبك<span>سنتصل بك لتأكيد التوصيل</span></div>
+</div></div>
+<div class="glass note" aria-hidden="true"><img src="bag.webp" width="720" height="800" alt=""><div><b>طلب جديد من وهران</b>حقيبة جلدية، 5500 دج</div></div>
+<div class="glass fee" aria-hidden="true"><div><b>التوصيل إلى وهران</b>700 دج إلى المنزل</div></div>
 </div>
 </div>
 </div>
 </header>
 <main>
-<section id="steps"><div class="wrap">
-<h2>من الفكرة إلى أول طلب في ثلاث خطوات</h2>
-<ol class="steps">
-<li><h3>سمِّ متجرك</h3><p>اختر الاسم والألوان، وأضف شعارك إن كان لديك واحد.</p></li>
-<li><h3>أضف منتجاتك</h3><p>ارفع الصور واكتب الوصف والسعر بالدينار الجزائري.</p></li>
-<li><h3>شارك الرابط وبِع</h3><p>انشر رابط متجرك على فيسبوك أو إنستغرام أو تيك توك، وتابع الطلبات من مكان واحد.</p></li>
+<section class="mess" id="mess"><div class="pin">
+<div class="wrap mid"><h2 class="rv">من رسائل متفرقة إلى طلب واحد واضح</h2><p>لا حاجة إلى نقل الأسماء والعناوين من المحادثات. كل المعلومات تصلك في مكان واحد.</p></div>
+<div class="field" id="field"><div class="halo"></div>
+<span class="say" data-x="-31" data-y="-20" data-r="-7">السلام، بشحال الحقيبة؟</span>
+<span class="say" data-x="27" data-y="-24" data-r="5">كاين توصيل لوهران؟</span>
+<span class="say" data-x="-13" data-y="-5" data-r="4">مازال متوفر؟</span>
+<span class="say" data-x="33" data-y="0" data-r="-4">ابعثلي رقم هاتفك</span>
+<span class="say" data-x="-36" data-y="8" data-r="6">شحال التوصيل للمكتب؟</span>
+<span class="say" data-x="10" data-y="9" data-r="-6">العنوان من فضلك</span>
+<span class="say" data-x="-19" data-y="23" data-r="-3">واش من لون كاين؟</span>
+<span class="say" data-x="24" data-y="24" data-r="7">أكّد لي الطلب</span>
+<div class="one" id="one"><div class="h"><img src="bag.webp" width="720" height="800" alt="حقيبة جلدية بنية" loading="lazy"><div><b>حقيبة جلدية</b>طلب جديد</div></div>
+<dl><div><dt>الزبونة</dt><dd>أمينة</dd></div><div><dt>الولاية</dt><dd>وهران، إلى المنزل</dd></div><div><dt>التوصيل</dt><dd>700 دج</dd></div><div class="tot"><dt>عند الاستلام</dt><dd>5500 دج</dd></div></dl></div>
+</div></div></section>
+
+<section class="sec" id="steps"><div class="wrap">
+<div class="mid"><h2 class="rv">متجرك جاهز في ثلاث خطوات</h2></div>
+<div class="flow">
+<ol id="tabs">
+<li aria-current="step"><button type="button"><strong>1. سمِّ متجرك</strong><span>اكتب الاسم واختر اللون. جرّب هنا، وسترى متجرك يتغير فورًا.</span></button></li>
+<li><button type="button"><strong>2. أضف منتجاتك</strong><span>صورة ووصف وسعر بالدينار الجزائري. هذا كل ما تحتاجه.</span></button></li>
+<li><button type="button"><strong>3. شارك الرابط وبِع</strong><span>انشره على فيسبوك أو إنستغرام أو تيك توك، وتابع الطلبات من مكان واحد.</span></button></li>
 </ol>
-</div></section>
-<section class="local"><div class="wrap two">
-<div>
-<h2>متجر يناسب طريقة البيع في الجزائر</h2>
-<div class="points">
-<div><h3>الدفع عند الاستلام أولًا</h3><p>يطلب الزبون باسمه ورقم هاتفه وولايته، ثم يدفع عندما يصله المنتج.</p></div>
-<div><h3>سعر توصيل لكل ولاية</h3><p>حدّد السعر إلى المنزل أو إلى المكتب، ليعرف الزبون المبلغ الكامل قبل الطلب.</p></div>
-<div><h3>واجهة عربية من البداية</h3><p>صفحات تُقرأ من اليمين إلى اليسار وتظهر جيدًا على الهاتف.</p></div>
+<div class="view" id="view">
+<div class="sc on"><div class="card front"><div data-shop>متجر الياسمين</div><p>أهلًا بك في متجرنا</p></div>
+<form class="card" id="try"><label for="shop">اسم المتجر</label><input type="text" id="shop" maxlength="24" placeholder="متجر الياسمين" autocomplete="off">
+<fieldset class="tones"><legend>اللون</legend><input type="radio" name="tone" value="#0b7a58" style="--c:#0b7a58" aria-label="زمردي" checked><input type="radio" name="tone" value="#0f5c73" style="--c:#0f5c73" aria-label="أزرق بحري"><input type="radio" name="tone" value="#a8552c" style="--c:#a8552c" aria-label="طيني"><input type="radio" name="tone" value="#07231b" style="--c:#07231b" aria-label="داكن"></fieldset></form></div>
+<div class="sc goods"><div class="good"><img src="bag.webp" width="720" height="800" alt="حقيبة جلدية" loading="lazy"><div><span>حقيبة جلدية</span><span>4800 دج</span></div></div><div class="good"><img src="perfume.webp" width="480" height="480" alt="قارورة عطر زجاجية" loading="lazy"><div><span>عطر</span><span>3100 دج</span></div></div><div class="good"><img src="vases.webp" width="480" height="480" alt="مزهريات فخارية" loading="lazy"><div><span>مزهرية</span><span>2200 دج</span></div></div></div>
+<div class="sc"><div class="glass ord link"><span>رابط&nbsp;<span data-shop>متجر الياسمين</span></span></div><div class="glass ord"><img src="bag.webp" width="720" height="800" alt="" loading="lazy"><div><b>وهران</b>حقيبة جلدية</div><em>5500 دج</em></div><div class="glass ord"><img src="perfume.webp" width="480" height="480" alt="" loading="lazy"><div><b>الجزائر</b>عطر</div><em>3600 دج</em></div><div class="glass ord"><img src="vases.webp" width="480" height="480" alt="" loading="lazy"><div><b>ورقلة</b>مزهرية</div><em>3100 دج</em></div></div>
 </div>
 </div>
-<table>
-<caption>أسعار توضيحية. كل تاجر يحدد أسعاره بنفسه.</caption>
-<thead><tr><th scope="col">الولاية</th><th scope="col">إلى المنزل</th><th scope="col">إلى المكتب</th></tr></thead>
-<tbody>
-<tr><th scope="row">الجزائر</th><td>500 دج</td><td>300 دج</td></tr>
-<tr><th scope="row">وهران</th><td>700 دج</td><td>450 دج</td></tr>
-<tr><th scope="row">قسنطينة</th><td>700 دج</td><td>450 دج</td></tr>
-<tr><th scope="row">ورقلة</th><td>900 دج</td><td>600 دج</td></tr>
-</tbody></table>
 </div></section>
-<section id="faq"><div class="wrap faq">
-<h2>أسئلة شائعة</h2>
-<div>
+
+<section id="pay"><div class="wrap">
+<div class="mid"><h2 class="rv">يعرف زبونك المبلغ قبل أن يطلب</h2><p>الدفع عند الاستلام هو الأساس، وسعر التوصيل واضح لكل ولاية.</p></div>
+<div class="pay">
+<form class="box calc" id="calc"><h3>جرّب الحساب</h3><p>أسعار توضيحية. كل تاجر يحدد أسعاره بنفسه.</p>
+<fieldset class="pick"><legend>الولاية</legend><label><input type="radio" name="w" value="500,300">الجزائر</label><label><input type="radio" name="w" value="700,450" checked>وهران</label><label><input type="radio" name="w" value="700,450">قسنطينة</label><label><input type="radio" name="w" value="900,600">ورقلة</label></fieldset>
+<fieldset class="pick"><legend>مكان التسليم</legend><label><input type="radio" name="p" value="0" checked>إلى المنزل</label><label><input type="radio" name="p" value="1">إلى المكتب</label></fieldset>
+<div class="total"><p>حقيبة جلدية 4800 دج + توصيل <span id="fee">700</span> دج</p><strong><span id="sum">5500</span> دج</strong></div></form>
+<div class="box"><h3>تابع كل طلب حتى الدفع</h3><ul class="life" id="life" aria-label="مثال لحالات الطلبات"><li>وهران <i data-s="3">تم الدفع</i></li><li>الجزائر <i data-s="2">في الطريق</i></li><li>ورقلة <i data-s="1">مؤكد</i></li></ul></div>
+<div class="box"><h3>عربية من أول كلمة</h3><p>كل شاشة مكتوبة من اليمين إلى اليسار، ومصممة للهاتف أولًا.</p><div class="words" aria-hidden="true"><div id="words"><span>المنتجات</span><span>الطلبات</span><span>الزبائن</span><span>التوصيل</span><span>السلة</span><span>الولايات</span></div></div></div>
+</div></div></section>
+
+<section class="sec" id="faq" style="padding-bottom:0"><div class="wrap faq">
+<h2 class="rv">أسئلة شائعة</h2><div>
 <details open><summary>ما هي منصة Tesswik؟</summary><p>Tesswik، وتُكتب بالعربية تيسويق، منصة تساعد الجزائريين على إنشاء متجر إلكتروني وإدارته بأنفسهم. فكرتها قريبة من Shopify، لكنها مصممة للسوق الجزائري.</p></details>
 <details><summary>هل يمكنني إنشاء متجري الآن؟</summary><p>ليس بعد. المنصة قيد التطوير، وسنعلن عن الإطلاق في هذه الصفحة.</p></details>
 <details><summary>هل أحتاج إلى معرفة البرمجة؟</summary><p>لا. نصمم Tesswik لتضيف منتجاتك وتنشر متجرك دون كتابة أي كود.</p></details>
 <details><summary>كيف يُكتب اسم Tesswik؟</summary><p>يُكتب بالحروف اللاتينية <span dir="ltr">T-e-s-s-w-i-k</span>. إذا بحثت عن Tasswik أو Tessik فأنت في المكان الصحيح.</p></details>
-</div>
-</div></section>
+</div></div></section>
 </main>
-<footer><div class="wrap row"><span dir="ltr">Tesswik</span><span>متاجر إلكترونية للجزائر، 2026</span></div></footer>
+<footer><div class="panel end"><canvas data-focus="0" aria-hidden="true"></canvas><div class="wrap"><h2 class="rv">كل متجر يبدأ باسم. ما اسم متجرك؟</h2><a class="btn" href="#steps">جرّب اسم متجرك</a></div><span class="big" dir="ltr" aria-hidden="true">Tesswik</span></div>
+<div class="foot"><span>Tesswik، تيسويق</span><span>متاجر إلكترونية للجزائر، 2026</span></div></footer>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,wait=ms=>new Promise(r=>setTimeout(r,ms));
+const seen=(el,fn,o)=>new IntersectionObserver(e=>fn(e[e.length-1].isIntersecting),o).observe(el);
+
+/* headings resolve word by word; Arabic letters are never split */
+if(!calm){
+  document.documentElement.classList.add('js');
+  $$('.rv').forEach(h=>{const w=h.textContent.trim().split(/\s+/);h.textContent='';w.forEach((t,i)=>{const s=document.createElement('span');s.className='w';s.style.setProperty('--i',i);s.textContent=t;h.append(s,' ')})});
+  $$('.rv,.up').forEach(e=>seen(e,v=>v&&e.classList.add('on'),{threshold:.2}));
+}
+
+/* aura */
+const FRAG=`precision highp float;uniform vec2 r,m;uniform float t,f;
+float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+void main(){vec2 u=gl_FragCoord.xy/r;float a=r.x/r.y;vec2 q=vec2((u.x-.5)*a,u.y-.5);
+q.x-=f*min(a,1.7)*.62;q+=m*.05;if(a<1.)q.y+=.38;vec2 e=q;float c=cos(.72),s=sin(.72);q=mat2(c,-s,s,c)*q;
+vec3 deep=vec3(.012,.095,.075),em=vec3(.03,.46,.33),jade=vec3(.2,.86,.64),pale=vec3(.82,1.,.91),glow=vec3(1.,.6,.4);
+vec3 col=deep+em*.55*exp(-dot(e,e)*2.6);
+for(int i=0;i<6;i++){float n=float(i);
+float y=q.y+.2*sin(q.x*1.7+t*.32+n*.55)+.07*sin(q.x*4.1-t*.41+n*1.7)-(n-2.8)*.135;
+float w=.2+.07*sin(n*1.9+t*.27+q.x*1.8);float d=y/w;
+float k=smoothstep(0.,.025,d)*exp(-d*1.9);
+float z=.5+.5*sin(q.x*2.1+n*1.15-t*.3);
+vec3 b=mix(em,jade,z);b=mix(b,pale,smoothstep(.62,.88,z));b=mix(b,glow,smoothstep(.84,1.,z)*.95);
+float v=exp(-dot(e,e)*(a<1.?3.4:1.75));vec3 l=b*(.95+.05*sin(d*70.+q.x*9.))*k*v;col=mix(col,b*b,k*v*.35);col=1.-(1.-col)*(1.-min(l,1.));}
+col*=1.-.35*smoothstep(.3,1.1,length(u-.5));
+col+=(h(gl_FragCoord.xy+fract(t))-.5)*.055;gl_FragColor=vec4(col,1.);}`;
+$$('canvas').forEach(cv=>{
+  const g=cv.getContext('webgl',{antialias:false,powerPreference:'low-power'});if(!g)return cv.remove();
+  const pr=g.createProgram();
+  for(const[k,src]of[[g.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}'],[g.FRAGMENT_SHADER,FRAG]]){const s=g.createShader(k);g.shaderSource(s,src);g.compileShader(s);g.attachShader(pr,s)}
+  g.linkProgram(pr);if(!g.getProgramParameter(pr,g.LINK_STATUS))return cv.remove();
+  g.useProgram(pr);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.bindAttribLocation(pr,0,'p');g.vertexAttribPointer(g.getAttribLocation(pr,'p'),2,g.FLOAT,false,0,0);
+  const U=n=>g.getUniformLocation(pr,n),ur=U('r'),ut=U('t'),um=U('m'),uf=U('f');let vis=false,run=false,mx=0,my=0,x=0,y=0;
+  const draw=now=>{x+=(mx-x)*.04;y+=(my-y)*.04;g.uniform1f(ut,now/1000+4);g.uniform2f(um,x,y);g.uniform1f(uf,innerWidth<900?0:+cv.dataset.focus);g.drawArrays(g.TRIANGLES,0,3)};
+  const size=()=>{const k=Math.min(devicePixelRatio,1.25);cv.width=cv.clientWidth*k;cv.height=cv.clientHeight*k;g.viewport(0,0,cv.width,cv.height);g.uniform2f(ur,cv.width,cv.height);draw(performance.now())};
+  new ResizeObserver(size).observe(cv);
+  const loop=n=>{if(!vis)return run=false;draw(n);requestAnimationFrame(loop)};
+  if(!calm){seen(cv,v=>{vis=v;if(v&&!run){run=true;requestAnimationFrame(loop)}});
+  addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=.5-e.clientY/innerHeight},{passive:true})}
+});
+
+/* phone places a real order, over and over */
+const stage=$('#stage'),phone=$('#phone');
+if(!calm){
+  let on=true;seen(stage,v=>on=v);
+  addEventListener('pointermove',e=>{phone.style.setProperty('--ry',9-(e.clientX/innerWidth-.5)*14+'deg');phone.style.setProperty('--rx',3+(e.clientY/innerHeight-.5)*-8+'deg')},{passive:true});
+  const step=s=>phone.className='phone '+s;
+  const press=async()=>{phone.classList.add('press');await wait(260);phone.classList.remove('press');await wait(120)};
+  (async()=>{const F=$$('[data-type]',phone);
+    stage.classList.remove('n','d');step('s0');
+    for(;;){
+      while(!on||document.hidden)await wait(400);
+      F.forEach(f=>f.textContent='');step('s0');await wait(2200);await press();
+      step('s1');await wait(950);
+      for(const f of F){for(let i=1;i<=f.dataset.type.length;i++){f.textContent=f.dataset.type.slice(0,i);await wait(75)}await wait(260)}
+      stage.classList.add('d');await wait(1500);await press();
+      step('s3');await wait(700);stage.classList.add('n');await wait(3400);
+      stage.classList.remove('d','n');await wait(500);
+    }})();
+}
+
+/* scattered messages collapse into one order, driven by scroll */
+const mess=$('#mess'),field=$('#field'),one=$('#one'),says=$$('.say').map(e=>({e,x:+e.dataset.x,y:+e.dataset.y,r:+e.dataset.r}));
+const clamp=v=>Math.max(0,Math.min(1,v)),smooth=v=>v*v*(3-2*v);
+function collapse(now){
+  const b=mess.getBoundingClientRect(),raw=calm?1:clamp(-b.top/(b.height-innerHeight)),p=smooth(clamp((raw-.12)/.55)),small=innerWidth<900;
+  says.forEach((s,i)=>{const k=smooth(clamp(p*1.5-i*.06)),q=1-k,fl=calm?0:Math.sin(now/1100+i*1.7)*9*q;
+    s.e.style.transform=`translate(-50%,-50%) translate(${s.x*q*(small?.62:1)}vw,${(s.y+(small?(i%2?5.5:-3):0))*q+fl/9}vh) rotate(${s.r*q}deg) scale(${1-k*.6})`;s.e.style.opacity=1-smooth(clamp((k-.55)/.45))});
+  const o=smooth(clamp((p-.5)/.5));field.style.setProperty('--p',o);
+  one.style.transform=`translate(-50%,-50%) scale(${.72+.28*o})`;one.style.opacity=o;one.style.filter=o>.98?'none':`blur(${(1-o)*18}px)`;
+}
+let mv=false;collapse(0);
+if(!calm)seen(mess,v=>{const go=!mv&&v;mv=v;if(go)requestAnimationFrame(function l(n){if(!mv)return;collapse(n);requestAnimationFrame(l)})});
+
+/* steps */
+const tabs=$('#tabs'),li=$$('li',tabs),sc=$$('.sc');let cur=0,auto=!calm,timer;
+function show(i){cur=i;li.forEach((l,j)=>j===i?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current'));sc.forEach((s,j)=>s.classList.toggle('on',j===i))}
+const stop=()=>{auto=false;clearInterval(timer);tabs.classList.remove('auto')};
+li.forEach((l,i)=>$('button',l).addEventListener('click',()=>{stop();show(i)}));
+$('#view').addEventListener('pointerdown',stop);$('#view').addEventListener('focusin',stop);
+seen($('#view'),v=>{clearInterval(timer);if(auto){tabs.classList.toggle('auto',v);if(v)timer=setInterval(()=>show((cur+1)%3),6000)}},{threshold:.4});
+$$('a[href="#steps"].btn').forEach(a=>a.addEventListener('click',()=>{stop();show(0);setTimeout(()=>$('#shop').focus({preventScroll:true}),calm?0:900)}));
+
+/* name and colour follow the visitor */
+$('#shop').addEventListener('input',e=>$$('[data-shop]').forEach(n=>n.textContent=e.target.value.trim()||'متجر الياسمين'));
+$('#try').addEventListener('submit',e=>e.preventDefault());
+$('.tones').addEventListener('change',e=>document.documentElement.style.setProperty('--shop',e.target.value));
+
+/* delivery total */
+const calc=$('#calc');let val=5500,raf;
+calc.addEventListener('change',()=>{const fee=+$('[name=w]:checked').value.split(',')[+$('[name=p]:checked').value],to=4800+fee,from=val,t0=performance.now();
+  $('#fee').textContent=fee;calc.style.setProperty('--k',(fee-500)/100);cancelAnimationFrame(raf);
+  (function l(n){const k=calm?1:clamp((n-t0)/700);val=Math.round(from+(to-from)*(1-(1-k)**3));$('#sum').textContent=val;if(k<1)raf=requestAnimationFrame(l)})(t0)});
+
+/* orders move forward */
+$('#words').innerHTML+=$('#words').innerHTML;$('#words').innerHTML+=$('#words').innerHTML;
+if(!calm){const S=['جديد','مؤكد','في الطريق','تم الدفع'],L=$$('#life i');let n=0;setInterval(()=>{const i=L[n++%3],s=(+i.dataset.s+1)%4;i.dataset.s=s;i.textContent=S[s]},1900)}
+</script>
 </body>
 </html>
