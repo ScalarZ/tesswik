@@ -117,7 +117,7 @@ def page(title, desc, url, kind, graph, heading, intro, main):
 <main class="wrap">
 {main}
 </main>
-<footer><a href="/">Tesswik، تيسويق</a><span>متاجر إلكترونية للجزائر، 2026</span></footer>
+<footer><a href="/">Tesswik، تيسويق</a><a href="/about/">عن Tesswik</a><span>متاجر إلكترونية للجزائر، 2026</span></footer>
 </body>
 </html>
 """
@@ -140,7 +140,8 @@ def write(path, text):
 
 
 posts = [load(p) for p in sorted(SRC.glob("*.html"), key=lambda p: int(p.name.split("-")[0]))]
-org = {"@type": "Organization", "name": "Tesswik", "url": f"{SITE}/"}
+org = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Tesswik", "alternateName": "تيسويق", "url": f"{SITE}/",
+       "sameAs": ["https://github.com/ScalarZ/tesswik"]}
 
 for i, p in enumerate(posts):
     modified = p.get("updated", p["date"])
@@ -167,8 +168,17 @@ write(ROOT / "blog" / "index.html", page(
     "دليلك إلى التجارة الإلكترونية في الجزائر", "مقالات عملية لمن يبيع عبر الإنترنت أو يريد أن يبدأ، مع مصادر يمكنك الرجوع إليها.",
     f'<div class="index">{links(posts)}</div>'))
 
+about_url = f"{SITE}/about/"
+about_desc = "Tesswik (تيسويق) منصة جزائرية قيد التطوير لإنشاء المتاجر الإلكترونية. تعرّف على ما ستقدمه، وما المتاح الآن، وكيف نكتب مقالاتنا."
+write(ROOT / "about" / "index.html", page(
+    "ما هي منصة Tesswik (تيسويق)؟", about_desc, about_url, "website",
+    [{"@type": "AboutPage", "url": about_url, "name": "ما هي منصة Tesswik (تيسويق)؟", "inLanguage": ["ar-DZ", "fr", "en"], "mainEntity": org},
+     crumbs(("Tesswik", f"{SITE}/"), ("عن Tesswik", about_url))],
+    "ما هي منصة Tesswik؟", "منصة لإنشاء المتاجر الإلكترونية في الجزائر، قيد التطوير.",
+    f'<article>{bidi((SRC / "about.htm").read_text(encoding="utf-8"))}</article>'))
+
 latest = max(p.get("updated", p["date"]) for p in posts)
-urls = [(f"{SITE}/", "2026-12-29"), (f"{SITE}/profit-calculator/", "2026-12-29"), (blog_url, latest)]
+urls = [(f"{SITE}/", "2026-12-29"), (f"{SITE}/profit-calculator/", "2026-12-29"), (about_url, "2026-12-29"), (blog_url, latest)]
 urls += [(p["url"], p.get("updated", p["date"])) for p in posts]
 write(ROOT / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
       + "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
