@@ -1,0 +1,21 @@
+# Tesswik (تيسويق)
+
+> Tesswik is an Algerian online store builder, currently in development. It is designed to let merchants create a store in Arabic without coding, with cash on delivery and delivery prices for each wilaya (province). You cannot create a store on it yet.
+
+The site is in Arabic. The about page also has short French and English descriptions.
+
+## Main pages
+
+- [Home](https://tesswik.vercel.app/): what Tesswik will offer
+- [About Tesswik](https://tesswik.vercel.app/about/): key facts in Arabic, French and English
+- [Profit calculator](https://tesswik.vercel.app/profit-calculator/): free cash on delivery profit calculator for Algerian sellers
+- [Blog](https://tesswik.vercel.app/blog/): guides to selling online in Algeria
+
+## Articles
+
+- [كيف تنشئ متجرًا إلكترونيًا في الجزائر خطوة بخطوة](https://tesswik.vercel.app/blog/create-online-store-algeria/): دليل عملي لإنشاء متجر إلكتروني في الجزائر: اختيار المنتج، حساب الربح، السجل التجاري واسم النطاق، الدفع عند الاستلام، التوصيل، وأول طلب.
+- [هل تحتاج إلى سجل تجاري للبيع عبر الإنترنت في الجزائر؟](https://tesswik.vercel.app/blog/commercial-register-online-selling-algeria/): ماذا يقول القانون 18-05 عن السجل التجاري ونطاق com.dz للبيع عبر الإنترنت في الجزائر، وهل تكفي بطاقة المقاول الذاتي، وما هي الغرامات.
+- [الدفع عند الاستلام في الجزائر: كيف يعمل وكم يكلفك؟](https://tesswik.vercel.app/blog/cash-on-delivery-algeria/): كيف يعمل الدفع عند الاستلام في الجزائر من الطلب إلى وصول المال إليك، وما التكاليف المخفية، وما الذي تتفق عليه مع شركة التوصيل قبل البدء.
+- [كيف تقلل الطلبات المرتجعة في الدفع عند الاستلام؟](https://tesswik.vercel.app/blog/reduce-returned-orders/): خطوات عملية لتقليل الطلبات المرتجعة في التجارة الإلكترونية بالجزائر: نص جاهز لمكالمة التأكيد، وأسباب الإرجاع، وطريقة قياس النسبة الصحيحة.
+- [شركات التوصيل في الجزائر: كيف تختار الأنسب لمتجرك؟](https://tesswik.vercel.app/blog/delivery-companies-algeria/): مقارنة شركات التوصيل في الجزائر للمتاجر الإلكترونية: التغطية المعلنة لياليدين وZR Express وMaystro وEMS، وأسئلة تطرحها قبل توقيع العقد.
+- [البيع عبر فيسبوك وإنستغرام في الجزائر: متى تحتاج إلى متجر؟](https://tesswik.vercel.app/blog/facebook-instagram-store-algeria/): مقارنة بين البيع برسائل فيسبوك وإنستغرام والبيع من متجر إلكتروني في الجزائر، مع علامات تخبرك أن الوقت حان لتنتقل وخطة انتقال بسيطة.

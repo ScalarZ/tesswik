@@ -186,3 +186,20 @@ print(f"built {len(posts)} articles")
 for p in posts:
     words = len(re.sub(r"<[^>]+>", " ", p["body"]).split())
     print(f"{p['slug']}: {words} words, title {len(p['title']) + 10}, desc {len(p['desc'])}")
+
+write(ROOT / "llms.txt", f"""# Tesswik (تيسويق)
+
+> Tesswik is an Algerian online store builder, currently in development. It is designed to let merchants create a store in Arabic without coding, with cash on delivery and delivery prices for each wilaya (province). You cannot create a store on it yet.
+
+The site is in Arabic. The about page also has short French and English descriptions.
+
+## Main pages
+
+- [Home]({SITE}/): what Tesswik will offer
+- [About Tesswik]({about_url}): key facts in Arabic, French and English
+- [Profit calculator]({SITE}/profit-calculator/): free cash on delivery profit calculator for Algerian sellers
+- [Blog]({blog_url}): guides to selling online in Algeria
+
+## Articles
+
+""" + "".join(f"- [{p['title']}]({p['url']}): {p['desc']}\n" for p in posts))
