@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar-DZ" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة أرباح التجارة الإلكترونية في الجزائر | Tesswik</title>
+<meta name="description" content="احسب ربحك الصافي من البيع بالدفع عند الاستلام في الجزائر بعد الإعلانات والطلبات الملغاة والمرتجعات، واعرف نسبة الإرجاع التي تبدأ عندها الخسارة.">
+<link rel="canonical" href="https://tesswik.vercel.app/profit-calculator/">
+<meta name="theme-color" content="#04201a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_DZ">
+<meta property="og:site_name" content="Tesswik">
+<meta property="og:title" content="حاسبة أرباح التجارة الإلكترونية في الجزائر | Tesswik">
+<meta property="og:description" content="احسب ربحك الصافي من البيع بالدفع عند الاستلام في الجزائر بعد الإعلانات والطلبات الملغاة والمرتجعات، واعرف نسبة الإرجاع التي تبدأ عندها الخسارة.">
+<meta property="og:url" content="https://tesswik.vercel.app/profit-calculator/">
+<meta property="og:image" content="https://tesswik.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"حاسبة أرباح التجارة الإلكترونية في الجزائر","url":"https://tesswik.vercel.app/profit-calculator/","description":"احسب ربحك الصافي من البيع بالدفع عند الاستلام في الجزائر بعد الإعلانات والطلبات الملغاة والمرتجعات، واعرف نسبة الإرجاع التي تبدأ عندها الخسارة.","applicationCategory":"BusinessApplication","operatingSystem":"Any","inLanguage":"ar-DZ","isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tesswik","item":"https://tesswik.vercel.app/"},{"@type":"ListItem","position":2,"name":"حاسبة الأرباح","item":"https://tesswik.vercel.app/profit-calculator/"}]}]}
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Alexandria;src:url(/alexandria-arabic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFC,U+200C-200E}
+@font-face{font-family:Alexandria;src:url(/alexandria-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+2000-200B,U+2010-206F,U+2212}
+:root{--ink:#07231b;--deep:#04201a;--em:#0b7a58;--jade:#35d8a4;--mist:#eef6f2;--glow:#ffb98a;--soft:#4d665d}
+*{box-sizing:border-box;margin:0}
+body{background:#fff;color:var(--ink);font:400 1.0625rem/1.8 Alexandria,"Geeza Pro",Tahoma,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--jade);outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,76rem);margin-inline:auto}
+h1,h2{font-weight:500;line-height:1.35;text-wrap:balance}
+h1{font-size:clamp(2.1rem,4.2vw,3.75rem);max-width:16em}
+h2{font-size:clamp(1.6rem,2.8vw,2.4rem)}
+.panel{margin:.6rem;border-radius:1.9rem;overflow:hidden;color:#fff;background:radial-gradient(45rem 34rem at 12% 34%,#ffb98a38,transparent 60%),radial-gradient(70rem 50rem at 10% 45%,#0b7a58,#04201a 75%);padding-bottom:clamp(1.25rem,4vw,3.5rem)}
+.top{display:flex;justify-content:space-between;align-items:center;padding-block:1.4rem}
+.logo{font-size:1.4rem;font-weight:600;text-decoration:none}
+.top a:last-child{text-decoration:none;opacity:.9;font-size:.98rem}.top a:last-child:hover{opacity:1}
+.lead{font-size:1.15rem;color:#dff3ea;max-width:36em;margin-block:1.1rem 2.5rem}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;align-items:stretch}
+form{background:#fff;color:var(--ink);border-radius:1.5rem;padding:clamp(1.25rem,2.6vw,2rem);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem 1rem;align-content:start}
+.n>span:first-child,.r>span{display:block;font-weight:500;font-size:.98rem}
+.in{display:flex;align-items:center;background:var(--mist);border-radius:1rem;padding-inline-end:1rem;margin-top:.35rem}
+.in:focus-within{outline:3px solid var(--em)}
+.in input{flex:1;width:100%;min-width:0;border:0;background:none;padding:.65rem 1rem;font-size:1.15rem;font-weight:500;outline:0;appearance:textfield;-moz-appearance:textfield}
+.in input::-webkit-inner-spin-button{display:none}
+.in i{font-style:normal;color:var(--soft);font-size:.92rem}
+.n small{display:block;color:var(--soft);font-size:.82rem;line-height:1.6;margin-top:.3rem}
+.r{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline}
+.r output{font-weight:600}
+.r input{grid-column:1/-1;width:100%;height:1.9rem;accent-color:var(--em);cursor:pointer}
+.res{border-radius:1.5rem;background:#04201ab3;padding:clamp(1.25rem,2.6vw,2rem);display:flex;flex-direction:column;gap:1.5rem}
+.res p{color:#dff3ea}
+.big strong{display:block;font-weight:500;font-size:clamp(2.7rem,6vw,5rem);line-height:1.3;white-space:nowrap}.big strong span{word-spacing:-.16em}
+.loss .big strong{color:var(--glow)}
+.dots{display:grid;grid-template-columns:repeat(20,1fr);gap:clamp(.2rem,.5vw,.4rem)}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--jade);transition:background .4s}
+.dots .b{background:var(--glow)}.dots .c{background:#ffffff40}
+.key{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.3rem 1.5rem;margin-top:.9rem;font-size:.95rem}
+.key li::before{content:"";display:inline-block;width:.75rem;height:.75rem;border-radius:50%;background:var(--k);margin-inline-end:.5rem}
+dl{margin-top:auto}
+dl div{display:flex;justify-content:space-between;gap:1rem;padding-block:.55rem;border-top:1px solid #ffffff26}
+dd{margin:0;font-weight:500;white-space:nowrap}
+.text{max-width:46rem;padding-block:clamp(3.5rem,8vw,6.5rem);display:grid;gap:3rem}
+.text p{margin-top:.9rem}.text ul{margin-top:.9rem;padding-inline-start:1.3rem;display:grid;gap:.6rem}
+.text li::marker{color:var(--em)}
+.sum{background:var(--mist);border-radius:1.4rem;padding:1.25rem 1.5rem;margin-top:1.2rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.5rem;padding:1.2rem 1.6rem 1.8rem;font-size:.95rem;color:var(--soft);border-top:1px solid #d5e5dd}
+@media(max-width:900px){.tool{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.n{display:flex;flex-direction:column}form{gap:1rem .7rem}.in input{padding-inline:.8rem .3rem}.in{padding-inline-end:.7rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="panel"><div class="wrap">
+<div class="top"><a class="logo" href="/" dir="ltr">Tesswik</a><a href="/">أنشئ متجرك</a></div>
+<h1>حاسبة أرباح التجارة الإلكترونية في الجزائر</h1>
+<p class="lead">سعر البيع ناقص سعر الشراء ليس ربحك. اكتب أرقامك لترى ما يبقى لك فعلًا بعد الإعلانات والطلبات الملغاة والمرتجعات.</p>
+<div class="tool">
+<form id="f" aria-label="أرقام متجرك">
+<label class="n" for="price"><span>سعر البيع</span><span class="in"><input type="number" id="price" min="0" step="10" inputmode="numeric" value="4800"><i>دج</i></span></label>
+<label class="n" for="cost"><span>تكلفة المنتج</span><span class="in"><input type="number" id="cost" min="0" step="10" inputmode="numeric" value="2500"><i>دج</i></span></label>
+<label class="n" for="ad"><span>الإعلان لكل طلب</span><span class="in"><input type="number" id="ad" min="0" step="10" inputmode="numeric" value="400"><i>دج</i></span><small>ميزانية الإعلان مقسومة على كل الطلبات المسجلة</small></label>
+<label class="n" for="pack"><span>التغليف والتأكيد</span><span class="in"><input type="number" id="pack" min="0" step="10" inputmode="numeric" value="50"><i>دج</i></span><small>لكل طلب مشحون</small></label>
+<label class="n" for="ship"><span>توصيل تدفعه أنت</span><span class="in"><input type="number" id="ship" min="0" step="10" inputmode="numeric" value="0"><i>دج</i></span><small>اتركه 0 إذا كان الزبون يدفع التوصيل</small></label>
+<label class="n" for="ret"><span>تكلفة الإرجاع</span><span class="in"><input type="number" id="ret" min="0" step="10" inputmode="numeric" value="250"><i>دج</i></span><small>ما تدفعه عن كل طلب مرتجع</small></label>
+<label class="r" for="conf"><span>الطلبات المؤكدة من كل الطلبات</span><output id="confo" for="conf">80%</output><input type="range" id="conf" min="1" max="100" value="80"></label>
+<label class="r" for="back"><span>المرتجعات من الطلبات المشحونة</span><output id="backo" for="back">25%</output><input type="range" id="back" min="0" max="99" value="25"></label>
+</form>
+<div class="res" id="res">
+<div class="big" aria-live="polite"><p>ربحك الصافي من كل طلب مسلّم</p><strong><span id="per" dir="ltr">1&nbsp;483</span> دج</strong><p id="msg">تبدأ الخسارة إذا تجاوزت المرتجعات 68% من الطلبات المشحونة.</p></div>
+<div><p>ماذا يحدث لكل 100 طلب؟</p><div class="dots" id="dots" aria-hidden="true" style="margin-top:.7rem"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div>
+<ul class="key"><li style="--k:#35d8a4"><span id="nd">60</span> مسلّم</li><li style="--k:#ffb98a"><span id="nb">20</span> مرتجع</li><li style="--k:#ffffff40"><span id="nc">20</span> ملغى قبل الشحن</li></ul></div>
+<dl>
+<div><dt>المداخيل من 100 طلب</dt><dd><span id="rev" dir="ltr">288&nbsp;000</span> دج</dd></div>
+<div><dt>كل التكاليف</dt><dd><span id="out" dir="ltr">199&nbsp;000</span> دج</dd></div>
+<div><dt>الربح الصافي من 100 طلب</dt><dd><span id="net" dir="ltr">89&nbsp;000</span> دج</dd></div>
+<div><dt>أقل سعر بيع دون خسارة</dt><dd><span id="min" dir="ltr">3&nbsp;317</span> دج</dd></div>
+</dl>
+</div>
+</div>
+</div></header>
+<main class="wrap text">
+<section><h2>كيف نحسب الربح الصافي؟</h2>
+<p>في البيع بالدفع عند الاستلام تدفع الإعلان عن كل طلب، لكنك لا تقبض إلا ثمن الطلبات التي استلمها الزبون. لذلك نحسب على 100 طلب مسجل، لا على طلب واحد ناجح.</p>
+<p class="sum">الربح الصافي = مداخيل الطلبات المسلّمة، ناقص تكلفة منتجاتها وتوصيلها، ناقص تكلفة المرتجعات، ناقص تغليف كل الطلبات المشحونة، ناقص الإعلان عن كل الطلبات المسجلة.</p></section>
+<section><h2>مثال بالأرقام</h2>
+<p>تبيع حقيبة بسعر 4800 دج وتكلفك 2500 دج. من 100 طلب تؤكد 80، ويرجع منها 20، فتقبض ثمن 60 طلبًا فقط.</p>
+<p>تبدو الحقيبة وكأنها تربحك 2300 دج، لكن الربح الصافي بعد كل التكاليف هو 1483 دج لكل طلب مسلّم. الأرقام التي تظهر عند فتح الصفحة هي أرقام هذا المثال، وليست متوسطات للسوق، فاستبدلها بأرقامك.</p></section>
+<section><h2>كيف تقلل المرتجعات؟</h2>
+<ul>
+<li>اتصل بالزبون قبل الشحن، وأكد المنتج والمقاس واللون والعنوان.</li>
+<li>اذكر المبلغ الكامل مع التوصيل قبل الطلب، حتى لا يتفاجأ الزبون عند الباب.</li>
+<li>استعمل صورًا حقيقية للمنتج، واكتب المقاسات والمادة بوضوح.</li>
+<li>اشحن بسرعة، فكلما طال الانتظار زاد احتمال أن يغير الزبون رأيه.</li>
+<li>سجل سبب كل إرجاع، وأوقف الإعلان عن المنتج الذي يرجع كثيرًا.</li>
+</ul></section>
+<section><h2>ما الذي لا تشمله الحاسبة؟</h2>
+<p>لا تشمل الضرائب والاشتراكات والرواتب والمصاريف الثابتة. وتفترض أن المنتج المرتجع يعود سليمًا ويمكن بيعه من جديد. إذا كانت منتجاتك تتلف عند الإرجاع، فأضف قيمتها إلى تكلفة الإرجاع.</p>
+<p>تُحسب النتيجة داخل متصفحك، ولا نحفظ الأرقام التي تكتبها.</p></section>
+<section><h2>من صنع هذه الحاسبة؟</h2>
+<p><a href="/">Tesswik (تيسويق)</a>، منصة جزائرية قيد التطوير لإنشاء متجر إلكتروني بالعربية مع الدفع عند الاستلام. الحاسبة مجانية ولا تحتاج إلى حساب.</p></section>
+</main>
+<footer class="foot"><a href="/">Tesswik، تيسويق</a><span>متاجر إلكترونية للجزائر، 2026</span></footer>
+<script>
+const $=i=>document.getElementById(i),ids=['price','cost','ad','pack','ship','ret','conf','back'];
+const fmt=n=>{n=Math.round(n);return(n<0?'\u2212':'')+String(Math.abs(n)).replace(/\B(?=(\d{3})+$)/g,'\u00a0')};
+const dots=[...$('dots').children];
+function run(){
+  const v=Object.fromEntries(ids.map(i=>[i,Math.max(0,parseFloat($(i).value)||0)]));
+  const c=v.conf/100,r=v.back/100,sent=100*c,ok=sent*(1-r),bad=sent*r;
+  const fixed=bad*v.ret+sent*v.pack+100*v.ad,rev=ok*v.price,out=ok*(v.cost+v.ship)+fixed,net=rev-out;
+  const m=v.price-v.cost-v.ship,even=(m-v.pack-v.ad/c)/(m+v.ret);
+  $('confo').textContent=v.conf+'%';$('backo').textContent=v.back+'%';
+  $('per').textContent=fmt(net/ok);$('rev').textContent=fmt(rev);$('out').textContent=fmt(out);$('net').textContent=fmt(net);
+  $('min').textContent=fmt(Math.ceil(v.cost+v.ship+fixed/ok));
+  const b=Math.round(bad),x=Math.round(100-sent),d=100-b-x;
+  $('nd').textContent=d;$('nb').textContent=b;$('nc').textContent=x;
+  dots.forEach((e,i)=>e.className=i<d?'d':i<d+b?'b':'c');
+  $('res').classList.toggle('loss',net<0);
+  $('msg').textContent=m<=0||even<0?'بهذه الأرقام تخسر حتى دون أي مرتجعات. ارفع السعر أو خفض التكاليف.':net<0?`أنت تخسر الآن. لتربح، يجب أن تنزل المرتجعات تحت ${Math.floor(even*100)}%.`:`تبدأ الخسارة إذا تجاوزت المرتجعات ${Math.floor(even*100)}% من الطلبات المشحونة.`;
+}
+$('f').addEventListener('input',run);$('f').addEventListener('submit',e=>e.preventDefault());run();
+</script>
+</body>
+</html>
