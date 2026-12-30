@@ -8,6 +8,7 @@ The site is in Arabic. The about page also has short French and English descript
 
 - [Home](https://tesswik.vercel.app/): what Tesswik will offer
 - [About Tesswik](https://tesswik.vercel.app/about/): key facts in Arabic, French and English
+- [Tasswik or Tesswik?](https://tesswik.vercel.app/tasswik/): how Tesswik differs from the Algerian government platform Tasswik and the Taswik Plus app, which are unrelated
 - [Profit calculator](https://tesswik.vercel.app/profit-calculator/): free cash on delivery profit calculator for Algerian sellers
 - [Blog](https://tesswik.vercel.app/blog/): guides to selling online in Algeria
 

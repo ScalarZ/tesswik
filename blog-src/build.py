@@ -177,8 +177,18 @@ write(ROOT / "about" / "index.html", page(
     "ما هي منصة Tesswik؟", "منصة لإنشاء المتاجر الإلكترونية في الجزائر، قيد التطوير.",
     f'<article>{bidi((SRC / "about.htm").read_text(encoding="utf-8"))}</article>'))
 
+name_url = f"{SITE}/tasswik/"
+name_title = "Tasswik أم Tesswik؟ اعرف المنصة التي تبحث عنها"
+name_desc = "تبحث عن Tasswik لإنشاء متجر إلكتروني في الجزائر؟ تعرّف على الفرق بين Tesswik (تيسويق) ومنصة Tasswik الحكومية وتطبيق Taswik Plus."
+write(ROOT / "tasswik" / "index.html", page(
+    name_title, name_desc, name_url, "website",
+    [{"@type": "WebPage", "url": name_url, "name": name_title, "description": name_desc, "inLanguage": ["ar-DZ", "fr"], "publisher": org},
+     crumbs(("Tesswik", f"{SITE}/"), ("Tasswik أم Tesswik؟", name_url))],
+    "Tasswik أم Tesswik؟", "أسماء متشابهة لمنصات مختلفة في الجزائر.",
+    f'<article>{bidi((SRC / "tasswik.htm").read_text(encoding="utf-8"))}</article>'))
+
 latest = max(p.get("updated", p["date"]) for p in posts)
-urls = [(f"{SITE}/", "2026-12-29"), (f"{SITE}/profit-calculator/", "2026-12-29"), (about_url, "2026-12-29"), (blog_url, latest)]
+urls = [(f"{SITE}/", "2026-12-30"), (f"{SITE}/profit-calculator/", "2026-12-29"), (about_url, "2026-12-30"), (name_url, "2026-12-30"), (blog_url, latest)]
 urls += [(p["url"], p.get("updated", p["date"])) for p in posts]
 write(ROOT / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
       + "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
@@ -197,6 +207,7 @@ The site is in Arabic. The about page also has short French and English descript
 
 - [Home]({SITE}/): what Tesswik will offer
 - [About Tesswik]({about_url}): key facts in Arabic, French and English
+- [Tasswik or Tesswik?]({name_url}): how Tesswik differs from the Algerian government platform Tasswik and the Taswik Plus app, which are unrelated
 - [Profit calculator]({SITE}/profit-calculator/): free cash on delivery profit calculator for Algerian sellers
 - [Blog]({blog_url}): guides to selling online in Algeria
 
